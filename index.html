@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KKMCL · Kernel Key Launcher — 轻量、纯净的 Minecraft 启动器</title>
+<meta name="description" content="KKMCL 是一款轻量、纯净、跨平台的 Minecraft Java 版启动器，支持版本安装与修复、模组下载、界面个性化、XAML 自定义主页与陶瓦联机。">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="KKMCL.ico" type="image/x-icon">
+<link rel="shortcut icon" href="KKMCL.ico">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="top">
+  <div class="top__in">
+    <a class="brand" href="index.html" aria-label="KKMCL 首页">
+      <img src="assets/icon.png" alt="" width="34" height="34">
+      <span><strong>KKMCL</strong><small>Kernel Key Launcher</small></span>
+    </a>
+    <button class="top__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu"><i></i><span class="vh">打开导航</span></button>
+    <nav class="nav" id="navMenu" aria-label="主导航">
+      <a href="index.html" class="on">首页</a>
+      <a href="features.html">功能</a>
+      <a href="gallery.html">截图</a>
+      <a href="kernel.html">Kernel</a>
+      <a href="changelog.html">版本</a>
+      <a href="download.html">下载</a>
+      <a href="faq.html">常见问题</a>
+      <a class="cta" href="https://github.com/LYCreeper2013/Kernel-Key-Launcher" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero__in">
+    <div>
+      <p class="eyebrow"><i></i>Java 21 · Windows / macOS / Linux</p>
+      <h1>
+        <span class="h1--name">KKMCL</span>
+        <span class="h1--sub">轻量、纯净的 Minecraft 启动器</span>
+      </h1>
+      <p class="lede">启动器不含广告与捆绑组件，亦不依赖额外的运行环境。版本安装、模组管理、界面个性化与联机功能均在单一窗口内完成。</p>
+      <div class="hero__act">
+        <a class="btn btn--pri" href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/releases/latest" target="_blank" rel="noopener">下载最新版 <b id="latestVersion">v1.2.0</b></a>
+        <a class="btn btn--gho" href="features.html">查看功能</a>
+      </div>
+      <ul class="stats">
+        <li><strong>Java 21</strong><span>基于 Swing，无需额外运行时</span></li>
+        <li><strong>3</strong><span>支持 Windows、macOS 与 Linux</span></li>
+        <li><strong>0</strong><span>无广告、后台服务与遥测</span></li>
+      </ul>
+    </div>
+    <figure class="hero__shot">
+      <img src="assets/shots/download.png" alt="KKMCL 下载页：版本列表、模组搜索与底部下载日志" width="1180" height="760">
+      <figcaption>下载页：版本列表、模组搜索与底部下载日志</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow">FEATURES</p>
+      <h2>功能齐备，无冗余内容</h2>
+      <p>以下为常用功能摘要，完整列表见「功能」页。</p>
+    </header>
+    <div class="cardGrid">
+        <article class="card">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M4 21h16"/></svg></span>
+          <h3>一键安装与修复</h3>
+          <p>版本 JSON、依赖库、资源索引与全部资源可一次下载完成；安装异常时可按 SHA-1 逐文件校验并修复。</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M4 12h10"/><path d="M4 17h7"/><circle cx="18" cy="16" r="3"/></svg></span>
+          <h3>四种加载器</h3>
+          <p>支持 Fabric、Quilt、Forge 与 NeoForge。Fabric 系写入官方 profile，Forge 系调用官方 installer 完成安装。</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 14h8"/></svg></span>
+          <h3>模组 · 资源包 · 光影</h3>
+          <p>内置 Modrinth 搜索，显示封面图标与实际版本号；各项操作进度均记录于下载日志。</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v10H3z"/><path d="M7 7v10"/><path d="M11 11h6"/><path d="M11 14h4"/></svg></span>
+          <h3>整合包安装</h3>
+          <p>支持 .mrpack 格式：自动识别加载器并安装对应本体，将 mods 与 overrides 放入正确目录。</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l5 3"/></svg></span>
+          <h3>主题与背景自定义</h3>
+          <p>提供 8 种预设主题色并支持自定义取色，选择后立即生效；背景图支持四种铺法，遮罩浓度与窗口透明度均可调节。</p>
+        </article>
+        <article class="card">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M9 13h6"/><path d="M9 16h4"/></svg></span>
+          <h3>XAML 自定义主页</h3>
+          <p>启动页右栏支持自定义：提供 30 个标签，可嵌套卡片、跳转按钮、时钟、内存与进度条，并可嵌入日志区域。</p>
+        </article>
+    </div>
+    <div class="more"><a class="btn btn--gho" href="features.html">查看全部 12 项功能</a></div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow">SCREENSHOTS</p>
+      <h2>界面预览</h2>
+      <p>以下截图均为启动器实际运行画面，未作美化处理。</p>
+    </header>
+    <figure class="frame">
+      <img src="assets/shots/personalization.png" alt="KKMCL 个性化设置页">
+      <figcaption>主题配色、背景图、背景音乐与自定义主页，修改后立即生效</figcaption>
+    </figure>
+    <div class="more"><a class="btn btn--gho" href="gallery.html">查看全部截图</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow">QUICK START</p>
+      <h2>快速开始</h2>
+    </header>
+    <ol class="steps">
+      <li class="step"><i>1</i><h3>安装 Java 21</h3><p>启动器要求 Java 21 或更高版本。未安装时界面会给出提示，亦可通过「下载 Java」安装 Temurin JRE。</p></li>
+      <li class="step"><i>2</i><h3>下载游戏版本</h3><p>在「下载」页选择所需版本；如需模组，同时选择对应的加载器。已安装的版本可随时执行校验与修复。</p></li>
+      <li class="step"><i>3</i><h3>自定义界面</h3><p>在「设置 → 个性化」中调整主题色、背景与音乐；如需自定义右栏，可编写 XAML 布局文件并放入 Kernel 目录。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>开始使用 KKMCL</h2>
+    <p>下载后即可启动，其余配置由启动器完成。</p>
+    <a class="btn btn--pri" href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/releases/latest" target="_blank" rel="noopener">下载 KKMCL</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand"><img src="assets/icon.png" alt="" width="28" height="28"><span>KKMCL · Kernel Key Launcher</span></div>
+    <nav class="footer__links" aria-label="页脚链接">
+      <a href="https://github.com/LYCreeper2013/Kernel-Key-Launcher" target="_blank" rel="noopener">仓库</a>
+      <a href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/issues" target="_blank" rel="noopener">问题反馈</a>
+      <a href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/releases" target="_blank" rel="noopener">所有版本</a>
+    </nav>
+    <p class="footer__note">Copyright © 2026 LYCreeper · 与 Mojang 无隶属关系</p>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

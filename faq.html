@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>常见问题 · KKMCL</title>
+<meta name="description" content="KKMCL 常见问题：Java 版本要求、mp3 背景音乐、Kernel 目录位置、陶瓦安装失败、加载器版本列表为空、崩溃排查与问题反馈。">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="KKMCL.ico" type="image/x-icon">
+<link rel="shortcut icon" href="KKMCL.ico">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="top">
+  <div class="top__in">
+    <a class="brand" href="index.html" aria-label="KKMCL 首页">
+      <img src="assets/icon.png" alt="" width="34" height="34">
+      <span><strong>KKMCL</strong><small>Kernel Key Launcher</small></span>
+    </a>
+    <button class="top__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu"><i></i><span class="vh">打开导航</span></button>
+    <nav class="nav" id="navMenu" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="features.html">功能</a>
+      <a href="gallery.html">截图</a>
+      <a href="kernel.html">Kernel</a>
+      <a href="changelog.html">版本</a>
+      <a href="download.html">下载</a>
+      <a href="faq.html" class="on">常见问题</a>
+      <a class="cta" href="https://github.com/LYCreeper2013/Kernel-Key-Launcher" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="pagehead">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h1>常见问题</h1>
+    <p>若问题仍未解决，请在 <a href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/issues" target="_blank" rel="noopener">Issues</a> 中提交，并附上配置与日志以便排查。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="faq">
+      <details><summary>启动器提示缺少 Java 或版本不匹配</summary><p>KKMCL 要求 Java 21 或更高版本。可通过启动页的「下载 Java」安装 Temurin JRE，亦可自行安装后在 Java 设置中指定路径。</p></details>
+      <details><summary>背景音乐使用 mp3 时没有声音</summary><p>mp3 播放依赖内置的 mp3spi 与 jlayer，正式发布的 exe 与 jar 已包含该依赖。若通过 IDEA 直接运行源码，需将 <code>libs</code> 目录下的三个 jar 添加至依赖。</p></details>
+      <details><summary>Kernel 文件夹位于何处</summary><p>位于 KKMCL.exe 同级目录。以源码方式运行时位于项目根目录（启动器会将 <code>target/classes</code> 映射回项目根），打包运行时位于 exe 所在目录。</p></details>
+      <details><summary>联机页无法安装陶瓦</summary><p>安装程序将依次尝试 Gitee、cnb.cool、alist 与 GitHub 四个源，并按 SHA-512 校验。若均不可用，可手动下载对应平台的 <code>terracotta-*-pkg.tar.gz</code>，再于联机页选择「从压缩包安装」。</p></details>
+      <details><summary>加载器版本列表为空</summary><p>已知问题：部分网络环境下无法获取 Forge、NeoForge、Fabric、Quilt 的版本列表，安装流程本身可正常执行。可先手动安装加载器版本，或等待后续版本修复。</p></details>
+      <details><summary>启动游戏后立即退出</summary><p>启动器会解析崩溃报告，通过「查看崩溃报告」可查看原因与日志开头；亦可在启动页导出日志后附至 Issues。</p></details>
+      <details><summary>可否安装到 U 盘</summary><p>可以。启动器为单目录程序，将 exe 或 jar 与 <code>Kernel</code> 目录一并复制到 U 盘即可；游戏目录可在设置中另行指定。</p></details>
+      <details><summary>如何反馈问题</summary><p>请在 <a href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/issues" target="_blank" rel="noopener">Issues</a> 中提交，并附上「设置 → 通用 → 打开配置目录」中的 <code>config.json</code> 与启动页日志，以便排查。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>开始使用 KKMCL</h2>
+    <p>下载后即可启动，其余配置由启动器完成。</p>
+    <a class="btn btn--pri" href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/releases/latest" target="_blank" rel="noopener">下载 KKMCL</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand"><img src="assets/icon.png" alt="" width="28" height="28"><span>KKMCL · Kernel Key Launcher</span></div>
+    <nav class="footer__links" aria-label="页脚链接">
+      <a href="https://github.com/LYCreeper2013/Kernel-Key-Launcher" target="_blank" rel="noopener">仓库</a>
+      <a href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/issues" target="_blank" rel="noopener">问题反馈</a>
+      <a href="https://github.com/LYCreeper2013/Kernel-Key-Launcher/releases" target="_blank" rel="noopener">所有版本</a>
+    </nav>
+    <p class="footer__note">Copyright © 2026 LYCreeper · 与 Mojang 无隶属关系</p>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
